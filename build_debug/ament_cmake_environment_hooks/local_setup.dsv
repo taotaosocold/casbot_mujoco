@@ -1,0 +1,2 @@
+source;share/casbot_mujoco/environment/ament_prefix_path.sh
+source;share/casbot_mujoco/environment/path.sh

@@ -1,0 +1,4 @@
+source;share/casbot_mujoco/local_setup.bash
+source;share/casbot_mujoco/local_setup.dsv
+source;share/casbot_mujoco/local_setup.sh
+source;share/casbot_mujoco/local_setup.zsh

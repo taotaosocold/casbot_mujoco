@@ -1,0 +1,10 @@
+/home/casbot/Desktop/casbot_mujoco/build_debug/CMakeFiles/uninstall.dir
+/home/casbot/Desktop/casbot_mujoco/build_debug/CMakeFiles/casbot_mujoco_uninstall.dir
+/home/casbot/Desktop/casbot_mujoco/build_debug/CMakeFiles/casbot_mujoco.dir
+/home/casbot/Desktop/casbot_mujoco/build_debug/CMakeFiles/test.dir
+/home/casbot/Desktop/casbot_mujoco/build_debug/CMakeFiles/edit_cache.dir
+/home/casbot/Desktop/casbot_mujoco/build_debug/CMakeFiles/rebuild_cache.dir
+/home/casbot/Desktop/casbot_mujoco/build_debug/CMakeFiles/list_install_components.dir
+/home/casbot/Desktop/casbot_mujoco/build_debug/CMakeFiles/install.dir
+/home/casbot/Desktop/casbot_mujoco/build_debug/CMakeFiles/install/local.dir
+/home/casbot/Desktop/casbot_mujoco/build_debug/CMakeFiles/install/strip.dir
